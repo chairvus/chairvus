@@ -19,7 +19,6 @@ i write code, tune models, and rice my mac so it *looks* like i know what i'm do
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/pytorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-000000?style=flat&logo=flask&logoColor=white)
 ![Shell](https://img.shields.io/badge/zsh-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
 ![macOS](https://img.shields.io/badge/macos-000000?style=flat&logo=apple&logoColor=white)
 ![Git](https://img.shields.io/badge/git-F05032?style=flat&logo=git&logoColor=white)
