@@ -1,4 +1,4 @@
-# hi, i'm arth 👋
+# Greetings, i'm arth 👋
 
 python developer & ml enthusiast from **yogyakarta 🌋**  
 i write code, tune models, and rice my mac so it *looks* like i know what i'm doing.
